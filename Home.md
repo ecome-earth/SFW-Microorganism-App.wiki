@@ -1,3 +1,3 @@
 Welcome to the SFW-Microorganism-App FAQ
 
-You find the FAQs on the right ->
+The FAQs are in the menu on the right ->
