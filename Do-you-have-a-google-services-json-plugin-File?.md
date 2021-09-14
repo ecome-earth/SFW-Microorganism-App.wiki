@@ -1,3 +1,5 @@
+Please create new firebase app and set it up like mentioned in the [readme file](https://github.com/mylife-plus/SFW-Microorganism-App/blob/main/README.md).
+
 silntmusic: <br/>
 "Hello I need the google-services.json in order to use google services that is implemented in the app(edited)"
 <br/><br/>
