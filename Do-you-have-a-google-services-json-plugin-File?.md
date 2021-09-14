@@ -13,11 +13,3 @@ like if i authenticate the user, to pass throught"
 <br/><br/>
 OutBurst:<br/>
 "The project won't even compile without the file as the packages are dependant on it"
-<br/><br/>
-silntmusic:<br/>
-"I know I'm making a separate project until i reach the file cuz i want to eventually add logic to authenticate users
-in profile -> uploads is that a vertical listview?
-of components?"
-<br/><br/>
-OutBurst: <br/>
-"yes"
