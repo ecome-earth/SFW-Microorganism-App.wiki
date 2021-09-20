@@ -1,6 +1,6 @@
 ### 1. Put your merged issues into your google sheet
 * Once your issue got reviewed and accepted you will get your own spreadsheet [here](https://docs.google.com/spreadsheets/d/1YpBcWnIJo6QBekfoUGzOmU0x7lZTHRxWNk-1TIoKSA8/edit?usp=drive_web&ouid=114004311000882268215)
-* Please enter your merged issue there like in the other spreadsheets.
+* Please enter your merged issue in there like shown in the other spreadsheets.
 
 ### 2. Create a wallet or an exchange account
 - **Install a wallet without kyc** and having full custody over your crypto. <br/>
