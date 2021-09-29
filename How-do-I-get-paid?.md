@@ -5,7 +5,7 @@
 ### 2. Create an exchange account
 Our DAO is deployed on [Polygon](https://polygon.technology/). That is why contributors can only get payed in MATIC tokens on the Polygon chain.
 
-- Download https://crypto.com/eea/app or create an account on https://www.binance.com/enon
+- Download https://crypto.com/eea/app or create an account on https://www.binance.com/en
 - in order to receive SFW tokens you need a Metamask wallet. Follow this instruction to set it up on your pc: https://medium.com/stakingbits/setting-up-metamask-for-polygon-matic-network-838058f6d844
 
 ### 3. getting payed
