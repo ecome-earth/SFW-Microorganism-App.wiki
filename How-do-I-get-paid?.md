@@ -8,7 +8,8 @@ Our DAO is deployed on [Polygon](https://polygon.technology/). That is why contr
 - Download https://crypto.com/eea/app on your phone and create an account there
 
 ### 3. getting payed
-* Copy your MATIC(Polygon) address into your spreadsheet.
+* search in your Crypto.com app your MATIC deposit address on the Polygon Network. 
+* Put your MATIC(Polygon) address into your spreadsheet.
 * you can see in github whether your issue get merged, when it get merged your issue gets closed and labeled as reviewed 
 * once that is done you get payed and the issue get labeled as paid [here](https://github.com/mylife-plus/SFW-Microorganism-App/issues?q=is%3Aissue+is%3Aclosed). 
 * The payment info will get added to your spreadsheet [here](https://docs.google.com/spreadsheets/d/1YpBcWnIJo6QBekfoUGzOmU0x7lZTHRxWNk-1TIoKSA8/edit?usp=drive_web&ouid=114004311000882268215) . 
