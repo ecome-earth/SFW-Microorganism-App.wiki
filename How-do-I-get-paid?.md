@@ -5,10 +5,11 @@
 ### 2. Create an exchange account
 Our DAO is deployed on [Polygon](https://polygon.technology/). That is why contributors can only get payed in MATIC tokens on the Polygon chain.
 
-- Download https://crypto.com/eea/app on your phone and create an account there
+- Download https://crypto.com/eea/app or create an account on https://www.binance.com/enon
+- in order to receive SFW tokens you need a Metamask wallet. Follow this instruction to set it up on your pc: https://medium.com/stakingbits/setting-up-metamask-for-polygon-matic-network-838058f6d844
 
 ### 3. getting payed
-* search in your Crypto.com app your MATIC deposit address on the Polygon Network. 
+* search in your app/wallet/exchange your MATIC deposit address on the Polygon Network. 
 * Put your MATIC(Polygon) address into your spreadsheet.
 * you can see in github whether your issue get merged, when it get merged your issue gets closed and labeled as reviewed 
 * once that is done you get payed and the issue get labeled as paid [here](https://github.com/mylife-plus/SFW-Microorganism-App/issues?q=is%3Aissue+is%3Aclosed). 
