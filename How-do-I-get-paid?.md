@@ -5,7 +5,7 @@
 ### 2. Create an exchange account
 Our DAO is deployed on [Polygon](https://polygon.technology/). That is why contributors can only get payed in MATIC tokens on the Polygon chain.
 
-- Create an account on https://binance.com/ or https://crypto.com/eea/app
+- Create an account on https://crypto.com/eea/app
 
 ### 3. getting payed
 * Copy your MATIC(Polygon) address into your spreadsheet.
